@@ -1,3 +1,13 @@
+
+<img width="1366" height="768" alt="Screenshot 2026-12-14 185147" src="https://github.com/user-attachments/assets/0127c91d-9c3f-411a-9a21-7af2cc0e5228" />
+<img width="1366" height="768" alt="Screenshot 2026-12-14 185252" src="https://github.com/user-attachments/assets/c8d876be-b290-4935-8e35-14f8aef8c9e2" />
+<img width="1366" height="768" alt="Screenshot 2026-12-14 185313" src="https://github.com/user-attachments/assets/952ea8f6-dcbb-4f89-9830-85745352573d" />
+<img width="1366" height="768" alt="Screenshot 2026-12-14 191701" src="https://github.com/user-attachments/assets/954409b0-744e-4c5c-b645-21ebbcc97b9d" />
+<img width="1366" height="768" alt="Screenshot 2026-12-14 191724" src="https://github.com/user-attachments/assets/fe052005-c46a-44a1-8654-3a583a64318b" />
+<img width="1366" height="768" alt="Screenshot 2026-12-14 191757" src="https://github.com/user-attachments/assets/9d2f90ba-307b-40d9-9cf5-b5f0d292fd99" />
+<img width="1366" height="768" alt="Screenshot 2026-12-14 191741" src="https://github.com/user-attachments/assets/3ea979d7-6bd0-4607-a9b5-f09335fa0653" />
+<img width="1366" height="768" alt="Screenshot 2026-12-14 191831" src="https://github.com/user-attachments/assets/b0f4144d-ed76-4410-ad4e-0dceee30d469" />
+
 # Task Management System
 
 A RESTful Task Management API built using Node.js, Express.js, MongoDB and Mongoose.
